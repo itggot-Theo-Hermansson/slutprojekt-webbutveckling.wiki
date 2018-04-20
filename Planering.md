@@ -12,11 +12,11 @@ Vad är syftet med hemsidan?: Syftet är att skapa en möjlighet för en specifi
 
 ![](https://github.com/itggot-Theo-Hermansson/slutprojekt-webbutveckling/blob/master/misc/Skiss2.jpg)
 
-3. Domskript
+3. # Domskript
 
 Det kommer finnas flertal transitons där rutor poppar upp för exempelvis att acceptera TOS när man bokar rådgivning. Även olika transitons i formulär. Det kommer att finnas olika paket som går att trycka på och när detta görs sker en transistion och en textruta kommer upp.
 
-4. Bildredigering
+4. # Bildredigering
 Jag kommer att använda mig av blurade bakgrunder och sedan skapa olika paket bilder. Vad jag menar med detta är bilder som består utav fler lager och komponenter.
 
 
