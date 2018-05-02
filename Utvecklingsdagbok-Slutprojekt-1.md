@@ -15,3 +15,17 @@ Jag hade kunnat utveckla mina skisser lite till och försökt jobba lite mer eff
 ## Vad ska jag göra nästa gång? 
 
 Jag kommer att fortsätta med konceptutveckling och göra klart huvuddesignen.
+
+# 27-04-18
+
+## Vad gick bra?
+
+Idag gjorde jag klart huvuddesignen och även de undersidor som behövdes för att projektet ska bli klart.
+
+## Vad gick mindre bra? 
+
+Daniel nekade mig feed forward 👎 
+
+## Vad ska jag göra nästa gång?
+
+Bildredigering är det som återstår att göra.
