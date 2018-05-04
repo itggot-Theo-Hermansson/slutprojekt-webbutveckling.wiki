@@ -29,3 +29,17 @@ Daniel nekade mig feed forward 👎
 ## Vad ska jag göra nästa gång?
 
 Bildredigering är det som återstår att göra.
+
+# 04-05-18
+
+## Vad gick bra?
+
+Idag gjorde jag klart spritesheets tills hemsidan som bidrog till optimerings delen.
+
+## Vad gick mindre bra?
+
+Jag är inte riktigt klar med all bildredigering som skall göras.
+
+## Vad ska jag göra nästa gång?
+
+Jag behöver skapa trisslotter till hemsidan och även göra klart det sista av bildredigeringen.
