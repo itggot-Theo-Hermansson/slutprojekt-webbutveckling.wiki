@@ -43,3 +43,17 @@ Jag är inte riktigt klar med all bildredigering som skall göras.
 ## Vad ska jag göra nästa gång?
 
 Jag behöver skapa trisslotter till hemsidan och även göra klart det sista av bildredigeringen.
+
+# 18-05-18
+
+## Vad gick bra?
+
+Idag har jag färdigställt de små moment som var kvar på projektet.
+
+## Vad gick mindre bra?
+
+Jag var lite tidig i min tidsplanering så blev en del tid över vilket jag inte använda effektivt.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång är deadline för projektet vilket gör att hela projektet skall vara klart vilket det är nu. 
